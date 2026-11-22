@@ -10,7 +10,8 @@
     "seed": "node server/seed.js",
     "test": "node --test tests/*.test.js",
     "build:html": "node build/build.mjs",
-    "love": "love love2d"
+    "love": "love love2d",
+    "game": "love game"
   },
   "engines": {
     "node": ">=22.5"
